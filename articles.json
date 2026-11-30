@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "nom": "PC",
+        "prix": 5000,
+        "categorie": "Informatique"
+    },
+    {
+        "id": 2,
+        "nom": "Souris",
+        "prix": 100,
+        "categorie": "Accessoires"
+    },
+    {
+        "id": 3,
+        "nom": "Clavier",
+        "prix": 250,
+        "categorie": "Accessoires"
+    }
+]

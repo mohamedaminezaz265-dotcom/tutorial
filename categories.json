@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "libelle": "Informatique"
+    },
+    {
+        "id": 2,
+        "libelle": "Accessoires"
+    },
+    {
+        "id": 3,
+        "libelle": "Design"
+    }
+]
